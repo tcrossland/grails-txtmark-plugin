@@ -1,4 +1,7 @@
 # Grails Txtmark Plugin
+
+> **Unmaintained.** This plugin was written for Grails 2 and hasn't changed since 2015. The repository is archived and kept for reference.
+
 Copyright (C) 2015 Tom Crossland  
 See LICENSE for licensing information.
 ***
